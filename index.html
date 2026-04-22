@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto AvançaTech - Astarote</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/avancatechReactJs.svg" type="image/x-icon">
+</head>
+
+<body onmouseleave="abrirAgradecimento()">
+
+    <header class="cabecalho-topo">
+        <h1>Astarote AvançaTech</h1>
+        <img src="img/reactSuperior.png" alt="Logo React"
+            class="logo-animado">
+    </header>
+
+    <main>
+        <section class="container-cartoes">
+            <div class="cartao-item">
+                <div class="area-imagem">
+                    <img src="img/reactJS.jpeg" alt="Foto 1" class="foto-principal" id="fotosCards">
+                    <img src="img/reactNative.jpeg" alt="Foto 2" class="foto-secundaria" id="fotosCards">
+                </div>
+                <h3>Módulo React</h3>
+            </div>
+
+            <div class="cartao-item">
+                <div class="area-imagem">
+                    <img src="img/cSharp.jpeg" alt="Foto 3" class="foto-principal">
+                    <img src="img/dotNet.jpeg" alt="Foto 4" class="foto-secundaria">
+                </div>
+                <h3>Módulo C# e DotNet</h3>
+            </div>
+
+            <div class="cartao-item">
+                <div class="area-imagem">
+                    <img src="img/cyber1.jpeg" alt="Foto 5" class="foto-principal">
+                    <img src="img/cyber2.jpeg" alt="Foto 6" class="foto-secundaria">
+                </div>
+                <h3>Cyber Security</h3>
+            </div>
+
+            <div class="cartao-item">
+                <div class="area-imagem">
+                    <img src="img/bancod1.jpeg" alt="Foto 7" class="foto-principal">
+                    <img src="img/bancod2.jpeg" alt="Foto 8" class="foto-secundaria">
+                </div>
+                <h3>Banco de Dados</h3>
+            </div>
+        </section>
+
+        <section class="info-projeto">
+            <div class="container-info">
+                <p>
+                    O projeto AvançaTech é uma iniciativa de qualificação profissional focada em tecnologia de ponta.
+                    Atuando em polos como o CEU Heliópolis, o programa prepara alunos para os desafios reais do mercado.
+                    Através de uma trilha de aprendizagem prática, abordamos desde lógica de programação até frameworks
+                    modernos.
+                    Nossos instrutores trazem experiência de mercado para garantir uma formação técnica sólida e
+                    atualizada.
+                    O compromisso do AvançaTech é transformar vidas através da educação tecnológica gratuita e de
+                    qualidade.
+                    Unimos teoria e prática para criar a próxima geração de desenvolvedores e especialistas em TI.
+                </p>
+
+                <img src="img/avancatechReactJs.svg" alt="Logo AvançaTech React" class="imagem-decorativa">
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-social">
+        <p>Desenvolvido por: Astarote - &reg;</p>
+        <p>Siga-nos: Instagram | LinkedIn | GitHub</p>
+    </footer>
+
+    <div id="janela-modal" class="fundo-modal">
+        <div class="caixa-mensagem">
+            <span class="botao-fechar" onclick="fecharAgradecimento()">&times;</span>
+            <h2>Obrigado pela visita!</h2>
+            <img src="https://picsum.photos/400/200?code" alt="Tecnologia">
+            <p>Volte sempre para conferir as novidades do Polo.</p>
+        </div>
+    </div>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+</body>
+
+<script src="js/script.js"></script>
+<!-- Vlibras inicio -->
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+<!-- Vlibras fim -->
+
+</html>
